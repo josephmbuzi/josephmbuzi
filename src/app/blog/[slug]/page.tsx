@@ -45,6 +45,7 @@ export async function generateMetadata({
   }
 
   const { title, description, image } = post.frontmatter;
+  const imageUrl = new URL(image, siteConfig.url).toString();
 
   return {
     metadataBase: new URL(siteConfig.url),
@@ -53,14 +54,21 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      images: [image],
+      images: [
+        {
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
       type: 'article',
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: [image],
+      images: [imageUrl],
     },
   };
 }
