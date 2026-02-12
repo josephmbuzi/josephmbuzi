@@ -18,7 +18,7 @@ interface BlogCardProps {
 
 export function BlogCard({ post }: BlogCardProps) {
   const { slug, frontmatter } = post;
-  const { title, description, image, tags, date } = frontmatter;
+  const { title, image, tags, date } = frontmatter;
 
   const formattedDate = new Date(date).toLocaleDateString('en-US', {
     year: 'numeric',
@@ -42,7 +42,7 @@ export function BlogCard({ post }: BlogCardProps) {
               {title}
             </h3>
           </Link>
-          <p className="text-secondary mt-4 line-clamp-3">{description}</p>
+          {/* <p className="text-secondary mt-4 line-clamp-3">{description}</p> */}
         </div>
       </CardContent>
       <CardFooter className="p-6 pt-0">
