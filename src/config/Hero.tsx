@@ -75,21 +75,26 @@ export const heroConfig = {
       component: 'NextJs',
     },
     {
-      name: 'Bun',
-      href: 'https://bun.sh/',
-      component: 'Bun',
+      name: 'Prisma',
+      href: 'https://www.prisma.io/',
+      component: 'Prisma',
     },
     {
-      name: 'PostgreSQL',
-      href: 'https://www.postgresql.org/',
-      component: 'PostgreSQL',
+      name: 'MongoDB',
+      href: 'https://www.mongodb.com/',
+      component: 'MongoDB',
     },
+    {
+      name: 'NodeJs',
+      href: 'https://nodejs.org/',
+      component: 'NodeJs',
+    }
   ],
 
   // Description Configuration
   description: {
     template:
-      'I build interactive apps using {skills:0}, {skills:1}, {skills:2}, {skills:3} and {skills:4}. With a focus on <b>UI</b> design.',
+      'I build interactive apps using {skills:0}, {skills:1}, {skills:2}, {skills:3}, {skills:5} and {skills:4}. With a focus on <b>UI</b> design.',
   },
 
   // Buttons Configuration
@@ -113,22 +118,22 @@ export const heroConfig = {
 export const socialLinks = [
   {
     name: 'X',
-    href: 'https://x.com/ramxcodes',
+    href: 'https://x.com/JosephMbuzi6',
     icon: <X />,
   },
   {
     name: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/ramxcodes/',
+    href: 'https://www.linkedin.com/in/joseph-mbuzi-b5002423a/',
     icon: <LinkedIn />,
   },
   {
     name: 'Github',
-    href: 'https://github.com/ramxcodes',
+    href: 'https://github.com/josephmbuzi',
     icon: <Github />,
   },
   {
     name: 'Email',
-    href: 'mailto:ramxcodes@gmail.com',
+    href: 'mailto:josephmbuzi9@gmail.com',
     icon: <Mail />,
   },
 ];

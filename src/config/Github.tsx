@@ -6,8 +6,8 @@
  */
 
 export const githubConfig = {
-  username: 'ramxcodes',
-  apiUrl: 'https://github-contributions-api.deno.dev',
+  username: 'josephmbuzi',
+  apiUrl: 'https://github.com/josephmbuzi',
 
   // Display settings
   title: 'GitHub Activity',

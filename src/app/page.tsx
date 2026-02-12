@@ -19,9 +19,9 @@ export default function page() {
       <About />
       <Github />
       <Blog />
-      <CTA />
-      <Setup />
-      <Journey />
+      {/* <CTA /> */}
+      {/* <Setup /> */}
+      {/* <Journey /> */}
     </Container>
   );
 }

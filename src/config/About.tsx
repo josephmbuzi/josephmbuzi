@@ -10,7 +10,6 @@ import TypeScript from '@/components/technologies/TypeScript';
 
 export const mySkills = [
   <ReactIcon key="react" />,
-  <Bun key="bun" />,
   <JavaScript key="javascript" />,
   <TypeScript key="typescript" />,
   <MongoDB key="mongodb" />,
@@ -21,6 +20,6 @@ export const mySkills = [
 ];
 
 export const about = {
-  name: 'Ramkrishna Swarnkar',
-  description: `I'm a Full Stack web developer and Open Source Contributor, I love building products to solve real-world problems. I'm specialized in building MVP's.`,
+  name: 'Joseph Mbuzi',
+  description: `I'm a Full Stack web developer and Mobile App Developer, I love building products to solve real-world problems. I'm specialized in building MVP's and scalable applications.`,
 };

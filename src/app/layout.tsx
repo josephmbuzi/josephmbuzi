@@ -32,7 +32,7 @@ export default function RootLayout({
               <Navbar />
               {children}
               <OnekoCat />
-              <Quote />
+              {/* <Quote /> */}
               <Footer />
               <ChatBubble />
               <UmamiAnalytics />

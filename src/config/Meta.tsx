@@ -12,16 +12,16 @@ export interface PageMeta {
 // Base site configuration
 export const siteConfig = {
   name: heroConfig.name,
-  title: 'Sleek Portfolio',
-  description: 'Sleek Portfolio Template by @Ramxcodes',
+  title: 'Joseph Mbuzi Portfolio',
+  description: 'Sleek Portfolio Template by @JosephMbuzi',
   url: process.env.NEXT_PUBLIC_URL || 'http://localhost:3000',
   ogImage: '/meta/opengraph-image.png',
   author: {
     name: about.name,
-    twitter: '@ramxcodes',
-    github: 'ramxcodes',
-    linkedin: 'ramxcodes',
-    email: 'ramxcodes@gmail.com',
+    twitter: '@josephmbuzi',
+    github: 'josephmbuzi',
+    linkedin: 'josephmbuzi',
+    email: 'josephmbuzi9@gmail.com',
   },
   keywords: [
     'portfolio',
@@ -107,6 +107,54 @@ export const pageMetadata: Record<string, PageMeta> = {
     ],
     ogImage: '/meta/blogs.png',
     twitterCard: 'summary_large_image',
+  },
+
+  // Dashboard page
+  '/dashboard': {
+    title: 'Dashboard - Content Overview',
+    description:
+      'Manage your work, projects, and blog content from a single dashboard.',
+    keywords: ['dashboard', 'cms', 'content management', 'projects', 'blog'],
+    ogImage: '/meta/projects.png',
+    twitterCard: 'summary',
+  },
+
+  // Dashboard projects page
+  '/dashboard/projects': {
+    title: 'Dashboard - Projects',
+    description:
+      'Manage and review your portfolio projects from the CMS dashboard.',
+    keywords: ['dashboard', 'cms', 'projects', 'portfolio'],
+    ogImage: '/meta/projects.png',
+    twitterCard: 'summary',
+  },
+
+  // Dashboard create project page
+  '/dashboard/projects/create': {
+    title: 'Dashboard - Create Project',
+    description:
+      'Add a new portfolio project from the CMS dashboard.',
+    keywords: ['dashboard', 'cms', 'projects', 'create'],
+    ogImage: '/meta/projects.png',
+    twitterCard: 'summary',
+  },
+
+  // Dashboard create blog page
+  '/dashboard/blog/create': {
+    title: 'Dashboard - Create Blog',
+    description: 'Create a new blog post from the CMS dashboard.',
+    keywords: ['dashboard', 'cms', 'blog', 'create'],
+    ogImage: '/meta/blogs.png',
+    twitterCard: 'summary',
+  },
+
+  // Dashboard blog page
+  '/dashboard/blog': {
+    title: 'Dashboard - Blog',
+    description: 'Manage and review your blog posts from the CMS dashboard.',
+    keywords: ['dashboard', 'cms', 'blog', 'posts'],
+    ogImage: '/meta/blogs.png',
+    twitterCard: 'summary',
   },
 
   // Resume page
