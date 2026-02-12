@@ -13,12 +13,12 @@ export interface PageMeta {
 export const siteConfig = {
   name: heroConfig.name,
   title: 'Joseph Mbuzi Portfolio',
-  description: 'Sleek Portfolio Template by @JosephMbuzi',
+  description: 'Joseph Mbuzi portfolio website',
   url: process.env.NEXT_PUBLIC_URL || 'http://localhost:3000',
   ogImage: '/meta/opengraph-image.png',
   author: {
     name: about.name,
-    twitter: '@josephmbuzi',
+    twitter: '@josephmbuzi6',
     github: 'josephmbuzi',
     linkedin: 'josephmbuzi',
     email: 'josephmbuzi9@gmail.com',
