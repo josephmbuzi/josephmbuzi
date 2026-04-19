@@ -72,7 +72,7 @@ export default function Hero() {
       </div>
 
       {/* Buttons */}
-      <div className="mt-8 flex gap-4">
+      {/* <div className="mt-8 flex gap-4">
         {buttons.map((button, index) => {
           const IconComponent =
             buttonIcons[button.icon as keyof typeof buttonIcons];
@@ -90,7 +90,7 @@ export default function Hero() {
             </Button>
           );
         })}
-      </div>
+      </div> */}
 
       {/* Social Links */}
       <div className="mt-8 flex gap-2">
